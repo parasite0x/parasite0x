@@ -9,8 +9,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7F7&center=true&vCenter=true&width=600&lines=Malware+Development+%26+Analysis;Reverse+Engineering+%7C+Exploit+Dev;Payload+Generation+%7C+Anti-Detection;Virus+%26+Trojan+Research;Red+Team+Operations;AI+Security+Research;Prompt+Injection+%26+LLM+Hijacking;AI+Red+Teaming+%26+Jailbreak+Research" alt="Typing SVG" />
 
 <p>
-  <img src="https://img.shields.io/github/followers/mazen91111?label=Followers&style=for-the-badge&color=00F7F7&labelColor=0d1117&logo=github" />
-  <img src="https://img.shields.io/github/stars/mazen91111?affiliations=OWNER&label=Stars&style=for-the-badge&color=00F7F7&labelColor=0d1117&logo=starship" />
+  <img src="https://img.shields.io/github/followers/parasite0x?label=Followers&style=for-the-badge&color=00F7F7&labelColor=0d1117&logo=github" />
+  <img src="https://img.shields.io/github/stars/parasite0x?affiliations=OWNER&label=Stars&style=for-the-badge&color=00F7F7&labelColor=0d1117&logo=starship" />
   <img src="https://img.shields.io/badge/Status-Hacking-00F7F7?style=for-the-badge&labelColor=0d1117&logo=gnubash" />
 </p>
 
@@ -77,22 +77,22 @@ parasite911@kali:~$ cat ai_research.txt
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mazen91111/mazen91111/output/github-snake-neon.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mazen91111/mazen91111/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/mazen91111/mazen91111/output/github-snake-neon.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parasite0x/parasite0x/output/github-snake-neon.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parasite0x/parasite0x/output/github-snake.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/parasite0x/parasite0x/output/github-snake-neon.svg" />
   </picture>
 </p>
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mazen91111&theme=tokyonight&background=0d1117&ring=00F7F7&fire=00F7F7&currStreakLabel=00F7F7&hide_border=true" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=parasite0x&theme=tokyonight&background=0d1117&ring=00F7F7&fire=00F7F7&currStreakLabel=00F7F7&hide_border=true" width="49%" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mazen91111&label=Profile%20Views&color=00F7F7&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=parasite0x&label=Profile%20Views&color=00F7F7&style=for-the-badge" alt="Profile views" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00F7F7&height=120&section=footer" width="100%" />
