@@ -2,7 +2,7 @@
 
 # ☠️ parasite911
 
-### `Cybersecurity Researcher | Malware Developer | Red Team Operator`
+### `Cybersecurity Researcher | Red Team Operator`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7F7&center=true&vCenter=true&width=600&lines=Malware+Development+%26+Analysis;Reverse+Engineering+%7C+Exploit+Dev;Payload+Generation+%7C+Anti-Detection;Virus+%26+Trojan+Research;Red+Team+Operations" alt="Typing SVG" />
 
