@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# ☠️ parasite911
+# ☠️ parasite0x
 
 ### `Cybersecurity Researcher | Red Team Operator | AI Security Researcher`
 
