@@ -89,14 +89,6 @@ parasite911@kali:~$ cat ai_research.txt
   <img src="https://streak-stats.demolab.com?user=mazen91111&theme=tokyonight&background=0d1117&ring=00F7F7&fire=00F7F7&currStreakLabel=00F7F7&hide_border=true" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mazen91111&bg_color=0d1117&color=00F7F7&line=00F7F7&point=ffffff&area=true&area_color=00F7F7&hide_border=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mazen91111&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
-</p>
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <p align="center">
